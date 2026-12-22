@@ -28,7 +28,7 @@ int read_csv_record(FILE *fp, char fields[MAX_COLS][MAX_FIELD_LEN]) {
                 if (next == '"') {
                     if (pos < MAX_FIELD_LEN - 1) fields[col][pos++] = '"';
                 } else {
-P                    in_quotes = 0;
+                    in_quotes = 0;
                     if (next != EOF) ungetc(next, fp);
                 }
             } else {
